@@ -103,7 +103,7 @@ public class App extends JFrame {
         }
 
         side.add(Box.createVerticalGlue());
-        JLabel info = Theme.label("<html>Dados salvos em:<br>" + Database.dataPath().replace(System.getProperty("user.home"), "~") + "</html>", Theme.SMALL, Theme.MUTED);
+        JLabel info = Theme.label("<html>Dados salvos em:<br>" + Database.dataPath().replace(new java.io.File(System.getProperty("user.home")).getAbsolutePath(), "~") + "</html>", Theme.SMALL, Theme.MUTED);
         info.setAlignmentX(LEFT_ALIGNMENT);
         side.add(info);
         side.add(Box.createVerticalStrut(8));
